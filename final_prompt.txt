@@ -1,0 +1,5 @@
+## Annuity / capital cost calculations produce unexpectedly low values
+
+When computing levelized costs for process chains, all CAPEX-related cost components are significantly underestimated — roughly 35% lower than expected. For example, a present value of 1000 at 8% over 20 years should yield an annual payment of approximately 101.85, but the tool returns about 65.87 instead.
+
+This affects all cost calculations that involve capital expenditure annualization, making the total production costs appear much cheaper than they actually are. The error only manifests when the interest rate is non-zero.
